@@ -1,0 +1,5 @@
+# Exact versions only: every dependency is pinned.
+savePrefix: ''
+
+# No dependency may run install scripts.
+allowBuilds: {}

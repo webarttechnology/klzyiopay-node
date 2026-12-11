@@ -1,0 +1,13 @@
+{
+  // CommonJS build for require() users, next to the ESM build (dist/esm).
+  // TypeScript 6.0 supports moduleResolution "bundler" together with module "commonjs" (node10 resolution
+  // is deprecated in 6.0). Source: TypeScript 6.0 release notes,
+  // https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/ (checked 2026-12-08).
+  // scripts/write-cjs-package.mjs then writes dist/cjs/package.json with "type": "commonjs".
+  "extends": "./tsconfig.build.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Bundler",
+    "outDir": "dist/cjs"
+  }
+}
