@@ -60,6 +60,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "staging:set": "node scripts/staging.mjs set",
+    "staging:restore": "node scripts/staging.mjs restore",
     "prepublishOnly": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "devDependencies": {
